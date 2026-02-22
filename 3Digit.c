@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+    int a;
+    printf("Enter a number:");
+    scanf("%d",&a);
+    if(a>99 && a<1000)
+        printf("%d is three digit number.",a);
+    else
+        printf("%d is not three digit number.",a);
+    return 0;
+}
